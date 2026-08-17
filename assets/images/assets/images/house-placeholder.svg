@@ -1,0 +1,12 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#E8E5DC"/>
+  <path d="M0 620L210 470L330 550L520 340L720 530L890 410L1200 630V800H0V620Z" fill="#8D9D88"/>
+  <path d="M315 625V420L600 250L885 420V625H315Z" fill="#17382E"/>
+  <path d="M275 440L600 215L925 440" stroke="#102A22" stroke-width="38"/>
+  <rect x="410" y="445" width="130" height="180" fill="#D8C9AE"/>
+  <rect x="660" y="420" width="130" height="110" fill="#F3F0E8"/>
+  <circle cx="1040" cy="155" r="70" fill="#D8C9AE"/>
+  <text x="600" y="720" text-anchor="middle" fill="#17382E" font-family="Georgia, serif" font-size="38">
+    Сосны
+  </text>
+</svg>

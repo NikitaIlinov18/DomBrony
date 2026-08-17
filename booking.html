@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Забронировать загородный дом Сосны посуточно."
+    />
+    <title>Бронирование — Сосны</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Prata&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="booking-page">
+    <header class="header header--solid">
+      <div class="container header__inner">
+        <a class="logo" href="index.html">
+          <span class="logo__mark">С</span><span>Сосны</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+        >
+          <span></span><span></span>
+        </button>
+
+        <nav class="nav">
+          <a href="index.html">Главная</a>
+          <a href="house.html">О доме</a>
+          <a href="index.html#location">Расположение</a>
+          <a class="button button--small active" href="booking.html"
+            >Забронировать</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="booking">
+        <div class="container">
+          <div class="booking__heading">
+            <div>
+              <p class="eyebrow">Бронирование</p>
+              <h1>Ваш отдых<br />начинается здесь</h1>
+            </div>
+            <p>
+              Выберите даты и оставьте контакты. Мы свяжемся с вами, подтвердим
+              доступность и отправим ссылку на предоплату.
+            </p>
+          </div>
+
+          <div class="booking__layout">
+            <form class="booking-form" id="booking-form">
+              <div class="form-section">
+                <div class="form-section__title">
+                  <span>01</span>
+                  <div>
+                    <h2>Даты и гости</h2>
+                    <p>Минимальный срок проживания — 2 ночи.</p>
+                  </div>
+                </div>
+
+                <div class="form-grid">
+                  <label>
+                    <span>Заезд</span>
+                    <input id="checkin" name="checkin" type="date" required />
+                  </label>
+                  <label>
+                    <span>Выезд</span>
+                    <input id="checkout" name="checkout" type="date" required />
+                  </label>
+                  <label>
+                    <span>Взрослые</span>
+                    <select id="adults" name="adults">
+                      <option value="1">1 взрослый</option>
+                      <option value="2" selected>2 взрослых</option>
+                      <option value="3">3 взрослых</option>
+                      <option value="4">4 взрослых</option>
+                      <option value="5">5 взрослых</option>
+                      <option value="6">6 взрослых</option>
+                      <option value="7">7 взрослых</option>
+                      <option value="8">8 взрослых</option>
+                    </select>
+                  </label>
+                  <label>
+                    <span>Дети</span>
+                    <select id="children" name="children">
+                      <option value="0" selected>Без детей</option>
+                      <option value="1">1 ребёнок</option>
+                      <option value="2">2 ребёнка</option>
+                      <option value="3">3 ребёнка</option>
+                      <option value="4">4 ребёнка</option>
+                    </select>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-section">
+                <div class="form-section__title">
+                  <span>02</span>
+                  <div>
+                    <h2>Ваши контакты</h2>
+                    <p>Используем данные только для связи по бронированию.</p>
+                  </div>
+                </div>
+
+                <div class="form-grid">
+                  <label>
+                    <span>Имя</span>
+                    <input
+                      name="name"
+                      type="text"
+                      placeholder="Александр"
+                      required
+                    />
+                  </label>
+                  <label>
+                    <span>Телефон</span>
+                    <input
+                      name="phone"
+                      type="tel"
+                      placeholder="+7 999 000-00-00"
+                      required
+                    />
+                  </label>
+                  <label class="form-grid__full">
+                    <span>Email</span>
+                    <input
+                      name="email"
+                      type="email"
+                      placeholder="mail@example.ru"
+                      required
+                    />
+                  </label>
+                  <label class="form-grid__full">
+                    <span>Комментарий</span>
+                    <textarea
+                      name="message"
+                      rows="4"
+                      placeholder="Расскажите о пожеланиях или задайте вопрос"
+                    ></textarea>
+                  </label>
+                </div>
+              </div>
+
+              <label class="consent">
+                <input type="checkbox" required />
+                <span
+                  >Соглашаюсь с правилами проживания и обработкой персональных
+                  данных.</span
+                >
+              </label>
+
+              <button class="button booking-form__submit" type="submit">
+                Отправить заявку
+              </button>
+
+              <p class="form-status" id="form-status" role="status"></p>
+            </form>
+
+            <aside class="booking-summary">
+              <img
+                src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=900&q=85"
+                alt="Дом Сосны"
+              />
+              <div class="booking-summary__body">
+                <p class="eyebrow">Ваше проживание</p>
+                <h2>Дом «Сосны»</h2>
+
+                <div class="summary-row">
+                  <span>Даты</span>
+                  <strong id="summary-dates">Не выбраны</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Гости</span>
+                  <strong id="summary-guests">2 гостя</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Количество ночей</span>
+                  <strong id="summary-nights">—</strong>
+                </div>
+
+                <div class="summary-total">
+                  <span>Предварительная стоимость</span>
+                  <strong id="summary-total">—</strong>
+                  <small>Точная стоимость будет подтверждена менеджером</small>
+                </div>
+
+                <ul>
+                  <li>Заезд после 15:00</li>
+                  <li>Выезд до 12:00</li>
+                  <li>Бесплатная отмена за 14 дней</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <a class="logo logo--light" href="index.html">
+          <span class="logo__mark">С</span><span>Сосны</span>
+        </a>
+        <div class="footer__links">
+          <a href="index.html">Главная</a>
+          <a href="house.html">О доме</a>
+          <a href="mailto:hello@sosny.house">hello@sosny.house</a>
+        </div>
+        <p>© <span data-year></span> Сосны</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
